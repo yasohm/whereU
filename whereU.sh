@@ -35,7 +35,7 @@ echo "
 █▌╚═════╝    ╚═╝        ╚═════╝ ╚═╝  ╚═╝╚═╝     ╚═╝  ▐█
 ███████████████████████████████████████████████████████
 
-[+] Author: yassin benhaida
+[+] Author: yassine benhaida
 [+] github:  @yasohm
 [+] Description: This tool uses Serveo to find the exact location of the user during social engineering or phishing engagements.                                                            
 
